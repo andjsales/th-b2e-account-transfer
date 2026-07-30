@@ -1,0 +1,34 @@
+{
+	"manifest_version": 3,
+	"name": "th-b2e profile transfer",
+	"version": "1.0.0",
+	"permissions": ["storage", "downloads"],
+	"background": { "service_worker": "background.js" },
+	"host_permissions": [
+		"https://www.trustedherd.com/*",
+		"https://trustedherd.com/*",
+		"https://files.trustedherd.com/*",
+		"https://b2epromo.staffconnect-app.com/*",
+		"https://nominatim.openstreetmap.org/*"
+	],
+	"action": {
+		"default_popup": "popup/popup.html",
+		"default_title": "Roster Bridge"
+	},
+	"content_scripts": [
+		{
+			"matches": [
+				"https://www.trustedherd.com/*",
+				"https://trustedherd.com/*",
+				"https://b2epromo.staffconnect-app.com/*"
+			],
+			"js": ["content/cities.js", "content/content.js"],
+			"run_at": "document_idle"
+		}
+	],
+	"icons": {
+		"16": "icons/icon16.png",
+		"48": "icons/icon48.png",
+		"128": "icons/icon128.png"
+	}
+}

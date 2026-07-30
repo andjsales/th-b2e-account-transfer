@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  body { font-family: system-ui, sans-serif; width: 260px; margin: 0; padding: 14px; color: #1f2937; }
+  h1 { font-size: 14px; margin: 0 0 10px; }
+  .row { display: flex; justify-content: space-between; font-size: 13px; padding: 4px 0; border-bottom: 1px solid #eee; }
+  .k { color: #6b7280; }
+  .v { font-weight: 600; text-align: right; max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .empty { font-size: 13px; color: #9ca3af; padding: 8px 0; }
+  button { width: 100%; margin-top: 12px; padding: 8px; background: #6d3be4; color: #fff; border: none; border-radius: 8px; font-weight: 600; font-size: 13px; cursor: pointer; }
+  .hint { font-size: 11px; color: #9ca3af; margin-top: 10px; line-height: 1.4; }
+</style>
+</head>
+<body>
+  <h1>Captured worker</h1>
+  <div id="body"><div class="empty">Nothing captured yet.</div></div>
+  <button id="clear">Clear</button>
+  <div class="hint">Capture on a Trusted Herd profile, then open B2E's Create User form and click "Fill from capture".</div>
+  <script src="popup.js"></script>
+</body>
+</html>
